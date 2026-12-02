@@ -1025,39 +1025,7 @@ h2 {
 }
 
 
-/* --- Course feedback panel --- */
-
-.feedback-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.4s ease-out;
-}
-
-.feedback-inner {
-    padding: 0 0 10px 0;
-}
-
-.feedback-inner h4 {
-    font-size: 11pt;
-    font-weight: bold;
-    margin: 18px 0 8px 0;
-    color: var(--text);
-}
-
-.feedback-inner h4:first-child {
-    margin-top: 0;
-}
-
-.metric-list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 10px 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4px 30px;
-    font-size: 11pt;
-    color: var(--grey);
-}
+/* --- Student feedback quotations --- */
 
 .student-feedback {
     margin: 8px 0;
@@ -1067,23 +1035,6 @@ h2 {
     font-size: 11pt;
     color: var(--grey);
     line-height: 1.5;
-}
-
-.feedback-toggle {
-    display: inline-block;
-    background: none;
-    border: none;
-    color: var(--text);
-    cursor: pointer;
-    padding: 0;
-    margin-top: 8px;
-    font-family: inherit;
-    font-size: 10pt;
-    text-decoration: underline;
-}
-
-.feedback-toggle:hover {
-    color: #0056b3;
 }
 
 
@@ -1458,10 +1409,6 @@ footer {
         margin: 0 6px;
     }
 
-    .metric-list {
-        grid-template-columns: 1fr;
-    }
-
     .course-list .course-term,
     .course-list .course-code {
         width: auto;
@@ -1539,7 +1486,6 @@ h5 {
     .pub-cite a:hover,
     .pub-addendum a:hover,
     .errata-toggle:hover,
-    .feedback-toggle:hover,
     .blog-entry-title a:hover,
     .blog-back a:hover,
     .updates-more a:hover,
