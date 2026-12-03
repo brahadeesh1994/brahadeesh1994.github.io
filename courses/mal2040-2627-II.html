@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAL2040 (Spring 2026&ndash;27) | Brahadeesh Sankarnarayanan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+        </script>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/svg+xml" href="../k7-torus-favicon.svg">
+</head>
+
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="logo-link">
+                <div class="logo-area">
+                    <picture>
+                        <source srcset="../k7-torus-dark.svg" media="(prefers-color-scheme: dark)">
+                        <img src="../k7-torus-light.svg" alt="CAT Lab Logo" class="lab-logo-img">
+                    </picture>
+                    <div class="lab-name">
+                        <span class="lab-title">CAT Lab</span>
+                        <span class="lab-subtitle">Combinatorial Applications &amp;&nbsp;Techniques</span>
+                    </div>
+                </div>
+            </a>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../research.html">Research</a></li>
+                <li><a href="../publications.html">Publications</a></li>
+                <li><a href="../team.html">The Team</a></li>
+                <li><a href="../photos.html">Photos</a></li>
+                <li><a href="../updates.html">Updates</a></li>
+                <li><a href="../join.html">Join Us</a></li>
+            </ul>
+            <div class="subnav-wrap">
+                <ul class="subnav">
+                    <li><a href="../about.html">About PI</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    <li><a href="../teaching.html" class="subnav-active">Teaching</a></li>
+                    <li><a href="../activities.html">Activities</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <p class="blog-back"><a href="../teaching.html">&larr; Teaching</a></p>
+
+        <h2>MAL2040: Design and Analysis of Experiments</h2>
+        <p class="profile-subtitle">Spring 2026&ndash;27 (Semester II) &middot; IIT Jodhpur<br>
+            Core course for BTech (Chemistry) and BTech (Engineering Science) students in their 2nd year</p>
+        <p class="profile-subtitle">L-T-P (C): 3-0-0 (3)<br>
+            Prerequisite: Basic probability and statistics</p>
+
+        <section class="activity-block">
+            <h3>Syllabus</h3>
+
+            <h4>Objectives</h4>
+            <p>The instructor will:</p>
+            <ol>
+                <li>provide background in the area of design and analysis of experiments;</li>
+                <li>provide sufficient knowledge of how to plan and conduct experiments in the engineering,
+                    physical and chemical sciences;</li>
+                <li>explain different methods to analyze the resulting data so that valid and objective
+                    conclusions are obtained.</li>
+            </ol>
+
+            <h4>Learning outcomes</h4>
+            <p>The students will be able to:</p>
+            <ol>
+                <li>use different statistical techniques, namely, estimation, tests of hypotheses, regression,
+                    etc., in different practical scenarios;</li>
+                <li>conduct scientific experiments in their own domains;</li>
+                <li>use different methodologies in order to analyze the experiment.</li>
+            </ol>
+
+            <h4>Contents</h4>
+            <ol>
+                <li>Introduction to Design of Experiments (2 lectures)
+                    <ul>
+                        <li>Why designed experimentation?</li>
+                        <li>Concept of experimental error</li>
+                        <li>Fundamental principles of experimentation</li>
+                    </ul>
+                </li>
+                <li>Statistical Preliminaries (2 lectures)
+                    <ul>
+                        <li>\(F\)-distribution</li>
+                        <li>Theory of random sampling</li>
+                    </ul>
+                </li>
+                <li>Analysis of Variance (6 lectures)
+                    <ul>
+                        <li>One-way analysis of variance, analysis of the fixed effects model</li>
+                        <li>Model adequacy checking, practical interpretation of results</li>
+                        <li>Multiple comparisons tests</li>
+                        <li>Two-way analysis of variance</li>
+                    </ul>
+                </li>
+                <li>Randomized Blocks, Latin Squares, and Related Designs (6 lectures)
+                    <ul>
+                        <li>Statistical analysis of the randomized complete block design (RCBD),
+                            model adequacy checking</li>
+                        <li>Estimating model parameters and the general regression significance test</li>
+                        <li>The Latin square design</li>
+                        <li>Statistical analysis of balanced incomplete block designs (BIBD),
+                            least squares estimation of the parameters</li>
+                        <li>Recovery of interblock information in the BIBD</li>
+                    </ul>
+                </li>
+                <li>Introduction to Factorial Designs (6 lectures)
+                    <ul>
+                        <li>Basic definitions and principles, the advantage of factorials</li>
+                        <li>Two-factor factorial design: statistical analysis of the fixed effects model,
+                            model adequacy checking, estimating the model parameters,
+                            choice of sample size, the assumption of no interaction in a two-factor model</li>
+                        <li>The \(2^k\) factorial design: the \(2^2\) and \(2^3\) designs,
+                            the general \(2^k\) design, a single replicate of the \(2^k\) design,
+                            addition of center points to the \(2^k\) design</li>
+                    </ul>
+                </li>
+                <li>Taguchi Methods (5 lectures)
+                    <ul>
+                        <li>Designing experiments using orthogonal arrays</li>
+                        <li>Multi-level and dummy-level designs</li>
+                        <li>Signal-to-noise ratio analysis, dynamic signal-to-noise ratio analysis</li>
+                    </ul>
+                </li>
+                <li>Response Surface Methodology (6 lectures)
+                    <ul>
+                        <li>Method of steepest ascent</li>
+                        <li>Analysis of second-order response surfaces: location of the stationary point,
+                            characterizing the response surface, ridge systems, multiple responses</li>
+                        <li>Designs for fitting response surfaces: designs for fitting first- and second-order
+                            models, blocking in response surface designs, computer-generated designs</li>
+                    </ul>
+                </li>
+                <li>Optimality (3 lectures)
+                    <ul>
+                        <li>Concepts of design optimality</li>
+                        <li>Multiple response optimization methods</li>
+                    </ul>
+                </li>
+                <li>Tutorial Sessions (6 classes)
+                    <ul>
+                        <li>Using R, Python, SPSS, or other software</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>Textbooks</h4>
+            <ul class="plain-list">
+                <li>
+                    Douglas C Montgomery,
+                    <em>Design and Analysis of Experiments</em>,
+                    seventh edition, Wiley India, New Delhi, 2009.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=7844" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Helge Toutenburg and Shalabh,
+                    <em>Statistical Analysis of Designed Experiments</em>,
+                    third edition, Springer, New York, 2009.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=16489" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Ranjit K Roy,
+                    <em>Design of Experiments Using the Taguchi Approach</em>,
+                    John Wiley &amp; Sons, New Jersey, 2001.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=16477" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+            </ul>
+            <h4>Reference books</h4>
+            <ul class="plain-list">
+                <li>
+                    George Casella,
+                    <em>Statistical Design</em>,
+                    Springer, Berlin, Heidelberg, 2008.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=16484" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Max D Morris,
+                    <em>Design of Experiments: An Introduction Based on Linear Models</em>,
+                    Chapman and Hall/CRC, New York, 2010.
+                </li>
+            </ul>
+            <h4>Online course material</h4>
+            <ul class="plain-list">
+                <li>
+                    J Maiti,
+                    <em>Design and Analysis of Experiments</em>,
+                    NPTEL Course Material, Department of Industrial and Systems Engineering, IIT Kharagpur.
+                    [<a href="https://nptel.ac.in/courses/110105087" target="_blank" rel="noopener">NPTEL</a>]
+                </li>
+            </ul>
+        </section>
+
+        <section class="activity-block">
+            <h3>Lectures</h3>
+            <p>The lecture slot, classroom, and timings will be announced here.</p>
+            <!--
+            <p>Classes are held in <strong>Slot X</strong> in lecture hall <strong>XXXXX</strong>,
+                Department of XXXXX
+                [<a href="XXXXX" target="_blank" rel="noopener">Google Maps</a>]:</p>
+            <ul class="plain-list">
+                <li>Day, time</li>
+                <li>Day, time</li>
+                <li>Day, time</li>
+            </ul>
+            <p>Office hours are held in my office, <strong>Room 116</strong>, Department of Mathematics
+                [<a href="https://www.google.com/maps/place/Department+Of+Mathematics,+IIT+JODHPUR/@26.4797658,73.1162819,19.07z/data=!4m6!3m5!1s0x3941eb19286b5e39:0x4360faf6ffa409af!8m2!3d26.4804468!4d73.1159351!16s%2Fg%2F11fy9bgmqx" target="_blank" rel="noopener">Google Maps</a>]:</p>
+            <ul class="plain-list">
+                <li>Day, time</li>
+            </ul>
+            <p>A calendar of lectures, tutorials, and assessment dates is maintained for this course
+                [<a href="XXXXX" target="_blank" rel="noopener">Google Calendar</a>].
+                Sign in with your IIT Jodhpur account to view or subscribe.</p>
+            -->
+            <p>Please note timetable adjustments as per the Academic Calendar.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Teaching assistants</h3>
+            <p>To be announced.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Evaluation</h3>
+            <p>To be announced.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Attendance</h3>
+            <p>Attendance in lectures is compulsory.
+                If you miss lectures for valid reasons (e.g., medical), please inform the instructor promptly.
+                Students who do not meet the <strong>80% attendance requirement</strong> will be awarded an F grade.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Assessments</h3>
+            <p>Assessment dates and venues will be listed here.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Course materials</h3>
+            <p>The primary text for this course is Douglas C Montgomery, <em>Design and Analysis of Experiments</em>, seventh edition, Wiley India, New Delhi, 2009. [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=7844" target="_blank" rel="noopener">IITJ Library</a>]</p>
+            <p>Course materials will be linked here as the course proceeds.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <hr class="footer-line">
+            <div class="footer-content">
+                <span class="copyright">&copy; 2026 Brahadeesh Sankarnarayanan</span>
+                <span class="lab-foot">CAT Lab &bull; IIT Jodhpur</span>
+                <span class="updated">Last updated: December 2026</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
