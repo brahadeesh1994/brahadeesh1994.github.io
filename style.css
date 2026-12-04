@@ -1031,7 +1031,6 @@ h2 {
     margin: 8px 0;
     padding-left: 15px;
     border-left: 2px solid var(--border);
-    font-style: italic;
     font-size: 11pt;
     color: var(--grey);
     line-height: 1.5;
