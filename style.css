@@ -346,6 +346,7 @@ h2 {
     margin: 22px 0 10px 0;
     padding-bottom: 4px;
     border-bottom: 1px solid var(--border);
+    scroll-margin-top: 80px;
 }
 
 
