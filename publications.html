@@ -87,6 +87,21 @@
                 [<a href="https://doi.org/10.4230/LIPIcs.FSTTCS.2026.18" target="_blank" rel="noopener">DOI</a>
                 &middot; <a href="https://doi.org/10.48550/arXiv.2609.23803" target="_blank" rel="noopener" title="arXiv:2609.23803 [math.CO]">arXiv</a>]
             </p>
+            <p class="pub-addendum">
+                <em>Errata.</em>
+                <button class="errata-toggle" onclick="toggleErrata(this)">[Show details]</button>
+            </p>
+            <div class="errata-panel">
+                <div class="errata-inner">
+                    <ul class="errata-list">
+                        <li>&sect;3.1, first item of the description of Alice&rsquo;s strategy: &ldquo;Alice colors the an arbitrary vertex&rdquo; should be &ldquo;Alice colors an arbitrary vertex&rdquo;.</li>
+                        <li>&sect;3.2, Figure 4(b): config\(_4\) is not used anywhere in the paper and may be ignored.</li>
+                        <li>&sect;3.2, proof of Lemma 3.3, last paragraph: the claim that if the color \(3\) makes \(w\) majority colored then the color \(2\) does not is false when \(\deg(w) = 3\) and the two children of \(w\) have colors \(2\) and \(3\) without being majority colored. The lemma still holds: since config\(_5\) does not arise, at most one color is excluded at \(w\) by a majority colored child, and if each of the other colors appeared on at least \(\lfloor \deg(w)/2 \rfloor\) children of \(w\), then \(w\) would have at least \(2\lfloor \deg(w)/2 \rfloor + 1 &gt; \deg(w) - 1\) children. So some available color does not make \(w\) majority colored.</li>
+                        <li>&sect;3.3, proof of Corollary 3.5: &ldquo;By Lemma 3.5&rdquo; should be &ldquo;By Corollary 3.4&rdquo;.</li>
+                        <li>&sect;3.3, proof of Theorem 1.1, first paragraph: &ldquo;Alice wins with \(4\) colors&rdquo; should be &ldquo;Alice wins with \(3\) colors&rdquo;.</li>
+                    </ul>
+                </div>
+            </div>
             <div class="pub-body">
                 <p class="pub-abstract"><strong>Abstract.</strong> A <em>majority coloring</em> (also called an <em>unfriendly partition</em>) of a graph \(G\) is a vertex coloring of \(G\) in which no vertex has more than half of its neighbors colored with its own color.
                     The least number of colors required for a majority coloring of \(G\) is the <em>majority chromatic number</em> \(\mu(G)\).
