@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.5.19)  2 DEC 2026 21:51
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2026.5.19)  18 DEC 2026 13:05
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -444,13 +444,13 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 278.
+(Font)              <8> on input line 274.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 278.
+(Font)              <6> on input line 274.
  [1
 
 ] [2]
-Underfull \hbox (badness 1242) in paragraph at lines 431--431
+Underfull \hbox (badness 1242) in paragraph at lines 432--432
 []\TU/lmr/m/n/10 Summer interns: Vaibhav Suvagiya and B James Mejulan (SURAJ Program);
  []
 
@@ -467,10 +467,10 @@ Package rerunfilecheck Info: File `CV.out' has not changed.
 Here is how much of TeX's memory you used:
  14020 strings out of 468174
  275115 string characters out of 5433150
- 782730 words of memory out of 5000000
+ 781730 words of memory out of 5000000
  42580 multiletter control sequences out of 15000+600000
  630056 words of font info for 66 fonts, out of 8000000 for 9000
  1360 hyphenation exceptions out of 8191
- 73i,12n,96p,1077b,584s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 73i,12n,96p,1077b,582s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on CV.pdf (6 pages).
