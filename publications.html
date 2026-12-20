@@ -88,7 +88,7 @@
                 &middot; <a href="https://doi.org/10.48550/arXiv.2609.23803" target="_blank" rel="noopener" title="arXiv:2609.23803 [math.CO]">arXiv</a>]
             </p>
             <p class="pub-addendum">
-                <em>Errata.</em>
+                <em>Errata.</em> <!--The arXiv version corrects typos in the published version.-->
                 <button class="errata-toggle" onclick="toggleErrata(this)">[Show details]</button>
             </p>
             <div class="errata-panel">
@@ -96,7 +96,7 @@
                     <ul class="errata-list">
                         <li>&sect;3.1, first item of the description of Alice&rsquo;s strategy: &ldquo;Alice colors the an arbitrary vertex&rdquo; should be &ldquo;Alice colors an arbitrary vertex&rdquo;.</li>
                         <li>&sect;3.2, Figure 4(b): config\(_4\) is not used anywhere in the paper and may be ignored.</li>
-                        <li>&sect;3.2, proof of Lemma 3.3, last paragraph: the claim that if the color \(3\) makes \(w\) majority colored then the color \(2\) does not is false when \(\deg(w) = 3\) and the two children of \(w\) have colors \(2\) and \(3\) without being majority colored. The lemma still holds: since config\(_5\) does not arise, at most one color is excluded at \(w\) by a majority colored child, and if each of the other colors appeared on at least \(\lfloor \deg(w)/2 \rfloor\) children of \(w\), then \(w\) would have at least \(2\lfloor \deg(w)/2 \rfloor + 1 &gt; \deg(w) - 1\) children. So some available color does not make \(w\) majority colored.</li>
+                        <li>&sect;3.2, proof of Lemma 3.3, last paragraph: the claim that if the color \(3\) makes \(w\) majority colored then the color \(2\) does not is false when \(\deg(w) = 3\) and the two children of \(w\) have colors \(2\) and \(3\) without being majority colored. The lemma still holds, by considering how many colors are legal for \(w\). If all three are legal, at most two of them make \(w\) majority colored, since that requires \(\floor{\deg(w)/2}\) children of \(w\) of that color. If exactly two are legal, then \(w\) has a majority colored child or at least \(\floor{\deg(w)/2} + 1\) children of the third color, and so at most one of the two legal colors makes \(w\) majority colored. If only one color is legal, then, since config\(_5\) does not arise, \(w\) has a majority colored child of one color and at least \(\floor{\deg(w)/2} + 1\) children of another, so \(w\) has fewer than \(\floor{\deg(w)/2}\) children of the remaining color, and that color does not make \(w\) majority colored. At least one color is always legal, since config\(_5\) does not arise and \(p(w)\) is uncolored.</li>
                         <li>&sect;3.3, proof of Corollary 3.5: &ldquo;By Lemma 3.5&rdquo; should be &ldquo;By Corollary 3.4&rdquo;.</li>
                         <li>&sect;3.3, proof of Theorem 1.1, first paragraph: &ldquo;Alice wins with \(4\) colors&rdquo; should be &ldquo;Alice wins with \(3\) colors&rdquo;.</li>
                     </ul>
