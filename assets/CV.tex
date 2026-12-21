@@ -162,6 +162,9 @@
   \noindent\hangindent=\datecol\hangafter=1%
   \makebox[\datecol][l]{\datefont #1}#2\par\endgroup}
 
+% Two or more lines in the date column of an entry
+\newcommand{\datelines}[1]{\smash{\begin{tabular}[t]{@{}l@{}}#1\end{tabular}}}
+
 % Tighter spacing for runs of one-line entries (course lists, memberships, etc.)
 \newenvironment{compactentries}{\par\begingroup\setlength{\parskip}{1.5pt}}{\par\endgroup\vspace{3.5pt}}
 
@@ -206,8 +209,7 @@ Principal Investigator: M~Rajesh Kannan}
 \entry{Aug 2024--Feb 2025}{\textbf{Post Doctoral Fellow}, Department of Mathematics, IIT Bombay \\
 Mentor: Niranjan Balachandran}
 
-\entry{2017--2018}{\textbf{Project Assistant}, Department of Mathematics, IISER Bhopal \\
-Sep--Nov 2017 and Apr--Jul 2018 \\
+\entry{\datelines{Sep--Nov 2017\\ Apr--Jul 2018}}{\textbf{Project Assistant}, Department of Mathematics, IISER Bhopal \\
 Project: ``Self-dual representations and signs'' \\
 Principal Investigator: Kumar Balasubramanian}
 
@@ -439,12 +441,12 @@ School of Artificial Intelligence and Data Science, IIT Jodhpur}
 %------------------------
 \cvsection{Fellowships, Awards and Honors}
 
-\entry{Aug 2024--Feb 2025}{Institute Post-Doctoral Fellowship, IIT Bombay}
+\entry{2024}{Institute Post-Doctoral Fellowship, IIT Bombay}
 
 \entry{2023}{IRCC support (Before submission of pre-synopsis) \\
 Industrial Research \& Consultancy Centre, IIT Bombay}
 
-\entry{2018--2023}{National Board for Higher Mathematics (NBHM) Research Award \\
+\entry{2018}{National Board for Higher Mathematics (NBHM) Research Award \\
 Department of Atomic Energy, Government of India}
 
 \entry{2017}{Joint CSIR--UGC National Eligibility Test for Junior Research Fellowship \\
@@ -560,9 +562,6 @@ Session at the STEM Teacher Training Program, organized (in association with Jod
 \entry{2026}{\emph{What is Combinatorial Thinking?} \\
 Summer School for Women in Mathematics and Statistics, ICTS, Bengaluru}
 
-\entry{2026}{\emph{A Combinatorial Gem of Maryam Mirzakhani: List Colorings of Planar Graphs} \\
-One Day Symposium Celebrating Women in Mathematics, IIT Jodhpur}
-
 \entry{2025}{\emph{Counting the Infinite} \\
 National Mathematics Day Guest Lecture, ``Prime Minister College of Excellence'' Government College Makroniya Bujurg, Sagar, Madhya Pradesh (online)}
 
@@ -570,6 +569,12 @@ National Mathematics Day Guest Lecture, ``Prime Minister College of Excellence''
 National Mathematics Day Webinar, Raja Bhoj Government College Katangi, Balaghat, Madhya Pradesh (online)}
 
 \cvsubsection{Expository Talks}
+
+\entry{2026}{\emph{The number of prime factors of a typical integer and the second moment method} \\
+International Conference Celebrating the 139th Birth Anniversary of Srinivasa Ramanujan, International Society for Quality Growth and Development (online)}
+
+\entry{2026}{\emph{A Combinatorial Gem of Maryam Mirzakhani: List Colorings of Planar Graphs} \\
+One Day Symposium Celebrating Women in Mathematics, IIT Jodhpur}
 
 \entry{2023}{\emph{How many orientations does a point have?} \\
 Students' Seminar, Department of Mathematics, IIT Bombay}
@@ -598,27 +603,27 @@ Mathematics Club Alumni Talk, IISER Bhopal}
 \entry{Autumn 2026--27}{MAL7060 Statistics for Data Science \\
 3 students; overall instructor rating 5.00/5 (mean, 2 responses)}
 \entry{Autumn 2026--27}{MAL6150 Probability and Statistics \\
-29 students; overall instructor rating 4.39/5 (mean)}
+29 students; overall instructor rating 4.39/5 (mean, 28 responses)}
 \entry{Autumn 2026--27}{MAL3040 Statistics \\
-19 students; overall instructor rating 4.10/5 (mean)}
+19 students; overall instructor rating 4.10/5 (mean, 17 responses)}
 \entry{Spring 2025--26}{MAL2040 Design and Analysis of Experiments \\
-49 students; overall instructor rating 3.70/5 (mean)}
+49 students; overall instructor rating 3.70/5 (mean, 48 responses)}
 \end{compactentries}
 
 \iffull
 \cvsubsection{Course Development: IIT Jodhpur}
 
-\entry{2026}{MAL2XXX Discrete Mathematics \\
-Core course, BS (Mathematics and Computing); co-designed with S~Verma}
+\entry{2026}{MAL2XX0 Discrete Mathematics \\
+Program Compulsory course, BS (Mathematics and Computing); co-designed with S~Verma}
 
-\entry{2026}{MAL3XXX Introduction to Combinatorics \\
-Elective course, BSc--BEd (Mathematics Major), Integrated Teacher Education Programme}
+\entry{2026}{MAL3XX0 Introduction to Combinatorics \\
+Specialization Elective course, Integrated BSc--BEd Program (Secondary Stage) with a Major in Mathematics}
 
-\entry{2026}{MAL3XXX Graph Theory \\
-Elective course, BSc--BEd (Mathematics Major), Integrated Teacher Education Programme}
+\entry{2026}{MAL3XX0 Graph Theory \\
+Specialization Elective course, Integrated BSc--BEd Program (Secondary Stage) with a Major in Mathematics; co-designed with S~Verma}
 
-\entry{2026}{MAL6XXX Programming Lab \\
-Core laboratory course, MSc (Mathematics); co-designed with K~Hiremath, G~Bhatnagar, M~Mandal and S~Verma}
+\entry{2026}{MAL6XX0 Programming Lab \\
+Program Compulsory course, MSc (Mathematics); co-designed with K~R~Hiremath, G~Bhatnagar, M~Mandal and S~Verma}
 \else
 \cvsubsection{Course Development: IIT Jodhpur}
 
@@ -912,6 +917,15 @@ Hindi translation in the Hindi edition, pp.~47--50, prepared under the supervisi
 % Conferences attended (full CV only)
 %------------------------
 \cvsection{Conferences, Workshops and External Courses Attended}
+
+\entry{2026}{International Conference Celebrating the 139th Birth Anniversary of Srinivasa Ramanujan \\ 
+International Society for Quality Growth and Development (online)}
+
+\entry{2026}{Workshop on Research Highlights in Programming Language \\
+IIT Delhi}
+
+\entry{2026}{Annual Conference on Foundations of Software Technology and Theoretical Computer Science \\
+IIT Delhi}
 
 \entry{2026}{MATRIX--MFO Tandem Workshop: Combinatorial Interchange \\
 MATRIX, Creswick, Australia (held simultaneously with MFO, Oberwolfach)}
