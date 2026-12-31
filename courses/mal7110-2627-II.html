@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAL7110 (Spring 2026&ndash;27) | Brahadeesh Sankarnarayanan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+        </script>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/svg+xml" href="../k7-torus-favicon.svg">
+</head>
+
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="logo-link">
+                <div class="logo-area">
+                    <picture>
+                        <source srcset="../k7-torus-dark.svg" media="(prefers-color-scheme: dark)">
+                        <img src="../k7-torus-light.svg" alt="CAT Lab Logo" class="lab-logo-img">
+                    </picture>
+                    <div class="lab-name">
+                        <span class="lab-title">CAT Lab</span>
+                        <span class="lab-subtitle">Combinatorial Applications &amp;&nbsp;Techniques</span>
+                    </div>
+                </div>
+            </a>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../research.html">Research</a></li>
+                <li><a href="../publications.html">Publications</a></li>
+                <li><a href="../team.html">The Team</a></li>
+                <li><a href="../photos.html">Photos</a></li>
+                <li><a href="../updates.html">Updates</a></li>
+                <li><a href="../join.html">Join Us</a></li>
+            </ul>
+            <div class="subnav-wrap">
+                <ul class="subnav">
+                    <li><a href="../about.html">About PI</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    <li><a href="../teaching.html" class="subnav-active">Teaching</a></li>
+                    <li><a href="../activities.html">Activities</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <p class="blog-back"><a href="../teaching.html">&larr; Teaching</a></p>
+
+        <h2>MAL7110: Foundations of Data Science</h2>
+        <p class="profile-subtitle">Spring 2026&ndash;27 (Semester II) &middot; IIT Jodhpur<br>
+            Core course for NEWTEC MTech (Data and Computational Sciences) students in their 1st semester</p>
+        <p class="profile-subtitle">L-T-P (C): 3-0-0 (3)<br>
+            Prerequisite: None</p>
+        <p class="profile-subtitle">Main instructor: Brahadeesh Sankarnarayanan<br>
+            Co-instructor: <a href="https://sites.google.com/view/abhisheksarkar" target="_blank" rel="noopener">Abhishek Sarkar</a></p>
+        <p class="profile-subtitle">The first module (Statistical Techniques) will be taught by Brahadeesh Sankarnarayanan,
+            and the second and third modules (Matrix Computations and Optimization Techniques) will be taught by Abhishek Sarkar.</p>
+
+        <section class="activity-block">
+            <h3>Syllabus</h3>
+
+            <h4>Objectives</h4>
+            <p>The instructor will:</p>
+            <ol>
+                <li>provide an understanding of statistical concepts for data scientists;</li>
+                <li>train the students to do matrix computations for implementing various numerical linear
+                    algebra algorithms;</li>
+                <li>train the students in the domain of linear and nonlinear programming.</li>
+            </ol>
+
+            <h4>Learning outcomes</h4>
+            <p>The students are expected to have the ability to:</p>
+            <ol>
+                <li>derive distributional results needed for statistical hypothesis testing, and perform
+                    hypothesis testing for the parameters of a normal population;</li>
+                <li>understand numerical linear algebraic methods and their usage for data analysis;</li>
+                <li>apply programming concepts for further applications in different areas of interest.</li>
+            </ol>
+
+            <h4>Contents</h4>
+
+            <h5>Statistical Techniques (13 lectures):</h5>
+            <ol>
+                <li>Probability Models and Sampling Techniques (3 lectures)
+                    <ul>
+                        <li>Normal, chi-square, and \(t\) distributions</li>
+                        <li>Basic concepts of random sampling, sampling from a normal distribution</li>
+                        <li>Properties of the sample mean and sample variance</li>
+                    </ul>
+                </li>
+                <li>Estimation (5 lectures)
+                    <ul>
+                        <li>Problem of point estimation, unbiased estimation</li>
+                        <li>Maximum likelihood estimators</li>
+                        <li>Shortest length confidence intervals for the mean and variance of a normal population</li>
+                    </ul>
+                </li>
+                <li>Tests of Hypotheses (5 lectures)
+                    <ul>
+                        <li>Basic concepts of statistical hypothesis testing, critical regions</li>
+                        <li>Type-I and Type-II errors, size and power of a test</li>
+                        <li>Tests for one-sample and two-sample problems from normal populations</li>
+                    </ul>
+                </li>
+            </ol>
+            <h5>Matrix Computations (13 lectures):</h5>
+            <ol>
+                <li>Matrix Algebra (3 lectures)
+                    <ul>
+                        <li>Matrix operations and types of matrices, rank of a matrix</li>
+                        <li>Eigenvalues, eigenvectors, and diagonalizable matrices</li>
+                        <li>Vector norms, matrix norms</li>
+                    </ul>
+                </li>
+                <li>Decompositions (8 lectures)
+                    <ul>
+                        <li>Spectral decomposition, Schur decomposition</li>
+                        <li>QR factorization</li>
+                        <li>Singular value decomposition (SVD)</li>
+                        <li>Polar decomposition, pseudoinverse</li>
+                    </ul>
+                </li>
+                <li>Approximations (2 lectures)
+                    <ul>
+                        <li>Least squares approximations</li>
+                        <li>Low-rank approximation</li>
+                    </ul>
+                </li>
+            </ol>
+            <h5>Optimization Techniques (13 lectures):</h5>
+            <ol>
+                <li>Unconstrained Optimization (7 lectures)
+                    <ul>
+                        <li>Convex sets, convex functions</li>
+                        <li>First- and second-order conditions</li>
+                        <li>Gradient descent method</li>
+                        <li>Application in linear and nonlinear regression</li>
+                    </ul>
+                </li>
+                <li>Constrained Optimization (6 lectures)
+                    <ul>
+                        <li>Karush&ndash;Kuhn&ndash;Tucker conditions</li>
+                        <li>Lagrange multiplier method</li>
+                        <li>Interior point method</li>
+                        <li>Application in support vector machines (SVM)</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>Textbooks</h4>
+            <ul class="plain-list">
+                <li>
+                    George Casella and Roger L Berger,
+                    <em>Statistical Inference</em>,
+                    second edition, Cengage Learning India Pvt. Ltd., New Delhi, 2002.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=8372" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Sheldon M Ross,
+                    <em>Stochastic Processes</em>,
+                    second edition, John Wiley &amp; Sons, New York, 1996.
+                </li>
+                <li>
+                    Carl D Meyer,
+                    <em>Matrix Analysis and Applied Linear Algebra</em>,
+                    SIAM, Philadelphia, 2000.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=7857" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Nirmal Singh Kambo,
+                    <em>Mathematical Programming Techniques</em>,
+                    revised edition, Affiliated East-West Press Pvt. Ltd., New Delhi, 1991.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=9270" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Amir Beck,
+                    <em>First-Order Methods in Optimization</em>,
+                    SIAM, Philadelphia, 2017.
+                </li>
+            </ul>
+            <h4>Reference books</h4>
+            <ul class="plain-list">
+                <li>
+                    Vijay K Rohatgi and A K Md Ehsanes Saleh,
+                    <em>An Introduction to Probability and Statistics</em>,
+                    second edition, Wiley India, New Delhi, 2001.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=8597" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Sheldon M Ross,
+                    <em>Introduction to Probability Models</em>,
+                    tenth edition, Academic Press/Elsevier, Amsterdam, 2010.
+                </li>
+                <li>
+                    Gene H Golub and Charles F Van Loan,
+                    <em>Matrix Computations</em>,
+                    fourth edition, Hindustan Book Agency, New Delhi, 2013.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=10642" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+                <li>
+                    Peter Lancaster and Miron Tismenetsky,
+                    <em>The Theory of Matrices: With Applications</em>,
+                    second edition, Academic Press, Orlando, 1985.
+                </li>
+                <li>
+                    Mokhtar S Bazaraa, Hanif D Sherali and C M Shetty,
+                    <em>Nonlinear Programming: Theory and Algorithms</em>,
+                    third edition, Wiley-Interscience, Hoboken, NJ, 2006.
+                    [<a href="https://libraryopac.iitj.ac.in/cgi-bin/koha/opac-detail.pl?biblionumber=8456" target="_blank" rel="noopener">IITJ Library</a>]
+                </li>
+            </ul>
+            <h4>Online course material</h4>
+            <ul class="plain-list">
+                <li>
+                    P N Agrawal and D N Pandey,
+                    <em>Numerical Linear Algebra</em>,
+                    NPTEL Course Material, Department of Mathematics, IIT Roorkee.
+                    [<a href="https://nptel.ac.in/courses/111107106" target="_blank" rel="noopener">NPTEL</a>]
+                </li>
+                <li>
+                    Adrijit Goswami and Debjani Chakraborty,
+                    <em>Optimization</em>,
+                    NPTEL Course Material, Department of Mathematics, IIT Kharagpur.
+                    [<a href="https://nptel.ac.in/courses/111105039" target="_blank" rel="noopener">NPTEL</a>]
+                </li>
+            </ul>
+        </section>
+
+        <section class="activity-block">
+            <h3>Lectures</h3>
+            <p>Classes are held in <strong>Slot J</strong>:</p>
+            <ul class="plain-list">
+                <li>Tuesday, 4:00&ndash;4:50 PM</li>
+                <li>Thursday, 4:00&ndash;4:50 PM</li>
+                <li>Friday, 4:00&ndash;4:50 PM</li>
+            </ul>
+            <p>The classroom will be announced here.</p>
+            <!--
+            <p>Office hours are held in my office, <strong>Room 116</strong>, Department of Mathematics
+                [<a href="https://www.google.com/maps/place/Department+Of+Mathematics,+IIT+JODHPUR/@26.4797658,73.1162819,19.07z/data=!4m6!3m5!1s0x3941eb19286b5e39:0x4360faf6ffa409af!8m2!3d26.4804468!4d73.1159351!16s%2Fg%2F11fy9bgmqx" target="_blank" rel="noopener">Google Maps</a>]:</p>
+            <ul class="plain-list">
+                <li>Day, time</li>
+            </ul>
+            -->
+            <p>A calendar of lectures and assessment dates is maintained for this course
+                [<a href="https://calendar.google.com/calendar/u/0?cid=Y19jbGFzc3Jvb21mN2U4OTBiYjM2OWJlYzJhOWY2MzIyMDM5MGViYzc1N0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener">Google Calendar</a>].
+                Sign in with your IIT Jodhpur account to view or subscribe.</p>
+            <p>Please note timetable adjustments as per the Academic Calendar (AY 2026&ndash;27)
+                [<a href="https://iitj.ac.in/PageImages/Gallery/06-2026/Academic-Calendar-AY-2026-27-639178076336417495.pdf" target="_blank" rel="noopener">PDF</a>]
+                and the List of Institute Holidays (Calendar Year 2027)
+                [<a href="https://iitj.ac.in/PageImages/Gallery/12-2026/List-of-Institute-Holiday-Year-2027-639323380486712132.pdf" target="_blank" rel="noopener">PDF</a>].
+            </p>
+            <p>Lecture updates will be posted on <a href="https://classroom.google.com/c/OTA0MzIwODIzODMx" target="_blank" rel="noopener">Google Classroom</a>.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Teaching assistants</h3>
+            <p>To be announced.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Evaluation</h3>
+            <ul class="plain-list">
+                <li>Major exam: 40 points</li>
+                <li>Minor exam: TBA</li>
+                <li>Quizzes: TBA</li>
+                <li>Assessments: TBA</li>
+                <li>Projects: TBA</li>
+            </ul>
+            <p>As per Circular No. IITJ/OAA/Circular/2024-25/52/683 (dated 8 July 2024),
+                &ldquo;the Major examination will encompass the entire syllabus and assess learning across the entire course.&rdquo;
+                [<a href="https://iitj.ac.in/PageImages/Gallery/03-2025/7.2_Circular_52Circular-No.-IITJOAACircular2024-2552683-dated-08-July-2024.pdf" target="_blank" rel="noopener">PDF</a>]</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Attendance</h3>
+            <p>Refer to Circular No. IITJ/OAA/Circular/2024-25/51/682 (dated 8 July 2024)
+                [<a href="https://iitj.ac.in/PageImages/Gallery/03-2025/7.1_Circular_51Circular-No.-IITJOAACircular2024-2551682-dated-08-July-2024.pdf" target="_blank" rel="noopener">PDF</a>].
+                Salient points are as follows:</p>
+            <ol>
+                <li>You are expected to have full attendance, unless a leave of absence is taken for valid medical or bonafide reasons.</li>
+                <li>In any case, your attendance should not fall below <strong>75%</strong>.</li>
+                <li>If you remain absent without sanctioned leave for more than two weeks, then you may be recommended for de-registration from the course.</li>
+                <li>If you are found to be absent from all academic activities for four or more than four weeks (not necessarily contiguous) in a semester,
+                    with or without sanctioned leave, then your registration will result in automatic semester withdrawal for all the courses.</li>
+                <li>If your attendance falls below 75% without any valid reason, you can be recommended for de-registration from the course to the SPGC.</li>
+            </ol>
+            <p>Your attendance record for the course is accessible here
+                [<a href="https://docs.google.com/spreadsheets/d/18eAtPLG7xc8mbauYA3qtRUGlVSUg_qCDEV8gAK5oph0/edit?usp=sharing" target="_blank" rel="noopener">Google Sheets</a>].</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Assessments</h3>
+            <p>Assessment dates and venues for the first module will be listed here.</p>
+        </section>
+
+        <section class="activity-block">
+            <h3>Course materials</h3>
+            <p>Course materials for the first module will be linked here as the course proceeds.</p>
+            <p>Check the Google Classroom page for updates.</p>
+            <ul class="plain-list">
+                <li><a href="https://docs.google.com/document/d/1jGV7MpJUsykahDqx59_eepkF8Mz9rA0dM8C_zC0IUiw/edit?usp=sharing" target="_blank" rel="noopener">First Course Handout</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <hr class="footer-line">
+            <div class="footer-content">
+                <span class="copyright">&copy; 2026 Brahadeesh Sankarnarayanan</span>
+                <span class="lab-foot">CAT Lab &bull; IIT Jodhpur</span>
+                <span class="updated">Last updated: December 2026</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
